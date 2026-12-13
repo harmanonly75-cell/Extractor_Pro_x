@@ -9,7 +9,7 @@ API_HASH = os.environ.get("API_HASH","0045976360d9e89a6ed71cdb4bd2305d")
 # ------------------------------------------------
 BOT_TOKEN = os.environ.get("BOT_TOKEN", "9124542729:AAFVKZySuVYF2BzikQFzk9MklYw2nTuXZL4")
 # ------------------------------------------------
-BOT_USERNAME = os.environ.get("BOT_USERNAME", "@extract_txt_new_bot")
+BOT_USERNAME = os.environ.get("BOT_USERNAME", "coursebbb_bot")
 BOT_TEXT = "℘ཞıŋƈɛ℘ıą"
 # ------------------------------------------------
 OWNER_ID = int(os.environ.get("OWNER_ID", "5881903938"))
